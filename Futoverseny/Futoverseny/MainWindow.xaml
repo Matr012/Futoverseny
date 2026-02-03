@@ -1,0 +1,55 @@
+﻿<Window x:Class="Futoverseny.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Maratoni futóverseny" Height="400" Width="600">
+    <DockPanel>
+
+        <!-- Menü -->
+        <Menu DockPanel.Dock="Top">
+            <MenuItem Header="Fájl">
+                <MenuItem Header="Megnyit" Click="Megnyit_Click"/>
+            </MenuItem>
+            <MenuItem Header="Eredménylista" Click="Eredmenylista_Click"/>
+        </Menu>
+
+        <!-- Tartalom -->
+        <Grid Margin="10">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="200"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Résztvevők listája -->
+            <GroupBox Header="Résztvevők" Grid.Column="0" Margin="5">
+                <ListBox Name="lbFutok" SelectionChanged="lbFutok_SelectionChanged"/>
+            </GroupBox>
+
+            <!-- Adatok -->
+            <Grid Grid.Column="1" Margin="10">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="120"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Label Content="Rajtszám:" Grid.Row="0" Grid.Column="0"/>
+                <TextBox Name="tbRajtszam" Grid.Row="0" Grid.Column="1" IsReadOnly="True"/>
+
+                <Label Content="Ország:" Grid.Row="1" Grid.Column="0"/>
+                <TextBox Name="tbOrszag" Grid.Row="1" Grid.Column="1" IsReadOnly="True"/>
+
+                <Label Content="Időeredmény:" Grid.Row="2" Grid.Column="0"/>
+                <TextBox Name="tbIdo" Grid.Row="2" Grid.Column="1" IsReadOnly="True"/>
+
+                <Label Content="Életkor:" Grid.Row="3" Grid.Column="0"/>
+                <TextBox Name="tbEletkor" Grid.Row="3" Grid.Column="1" IsReadOnly="True"/>
+            </Grid>
+        </Grid>
+
+    </DockPanel>
+</Window>

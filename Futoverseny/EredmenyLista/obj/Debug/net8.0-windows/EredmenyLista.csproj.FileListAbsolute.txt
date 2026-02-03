@@ -1,0 +1,9 @@
+C:\Users\pallm\source\repos\Futoverseny\EredmenyLista\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\pallm\source\repos\Futoverseny\EredmenyLista\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\pallm\source\repos\Futoverseny\EredmenyLista\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\pallm\source\repos\Futoverseny\EredmenyLista\obj\Debug\net8.0-windows\EredmenyLista_MarkupCompile.cache
+C:\Users\pallm\source\repos\Futoverseny\EredmenyLista\obj\Debug\net8.0-windows\EredmenyLista.g.resources
+C:\Users\pallm\source\repos\Futoverseny\EredmenyLista\obj\Debug\net8.0-windows\EredmenyLista.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pallm\source\repos\Futoverseny\EredmenyLista\obj\Debug\net8.0-windows\EredmenyLista.AssemblyInfoInputs.cache
+C:\Users\pallm\source\repos\Futoverseny\EredmenyLista\obj\Debug\net8.0-windows\EredmenyLista.AssemblyInfo.cs
+C:\Users\pallm\source\repos\Futoverseny\EredmenyLista\obj\Debug\net8.0-windows\EredmenyLista.csproj.CoreCompileInputs.cache
